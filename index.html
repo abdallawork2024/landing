@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakuna Matata Tours - Nile Cruise Adventure</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    .hero-section {
+      background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('Images/COVER.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #FFD95A, #D4AF37);
+      border: 2px solid #AA8C2C;
+      font-weight: bold;
+      color: #422006;
+      padding: 0.75rem 1.5rem;
+      border-radius: 0.75rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+      position: relative;
+    }
+    .btn-gold::after {
+      content: "\☥"; /* ankh symbol */
+      position: absolute;
+      right: 12px;
+      font-size: 1rem;
+      color: #422006;
+    }
+    .btn-gold:hover { transform: translateY(-2px); filter: brightness(1.1); }
+
+    .pharaonic-card {
+      border: 2px solid transparent;
+      position: relative;
+      transition: 0.3s;
+    }
+    .pharaonic-card:hover {
+      border-image: linear-gradient(to right, #D4AF37, #FFD95A) 1;
+      transform: translateY(-5px);
+    }
+    .divider {
+      display: flex; align-items: center; justify-content: center; margin: 3rem 0;
+    }
+    .divider::before, .divider::after {
+      content: ''; flex: 1; height: 2px; background: linear-gradient(to right, transparent, #D4AF37, transparent);
+    }
+    .divider-icon {
+      margin: 0 1rem; color: #D4AF37; font-size: 2rem;
+    }
+  </style>
+</head>
+<body class="bg-brand-cream text-gray-800 font-sans">
+
+  <!-- Top bar -->
+  <div class="bg-[#D4AF37] text-white text-center py-2 font-bold">
+    Book your Nile Cruise now starting from $99 only
+  </div>
+
+  <!-- Hero -->
+  <section class="hero-section min-h-[90vh] flex flex-col justify-center items-center text-center text-white px-6">
+    <h1 class="font-display text-5xl md:text-6xl font-extrabold mb-6">Sail in Luxury on the Nile</h1>
+    <p class="max-w-2xl mb-8 text-lg">5-star Nile Cruises between Luxor and Aswan on floating hotels with visits to Egypt’s most iconic temples and pharaonic landmarks.</p>
+    <a href="#form-section" class="btn-gold">Book Your Trip</a>
+  </section>
+
+  <!-- Divider -->
+  <div class="divider"><i class="fa-solid fa-feather divider-icon"></i></div>
+
+  <!-- Packages -->
+  <section class="py-16 container mx-auto px-6">
+    <h2 class="text-4xl font-display font-extrabold text-center mb-12">Choose Your Package</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-xl pharaonic-card text-center">
+        <h3 class="font-bold text-2xl mb-2">3 Nights / 4 Days</h3>
+        <p class="text-gray-600 mb-4">A short journey from Aswan to Luxor including the essential temples of the Nile.</p>
+        <a href="#form-section" class="btn-gold w-full inline-block">Book Now</a>
+      </div>
+      <div class="bg-white p-6 rounded-xl pharaonic-card text-center">
+        <h3 class="font-bold text-2xl mb-2">4 Nights / 5 Days</h3>
+        <p class="text-gray-600 mb-4">The classic route with Karnak, Luxor Temple, and the Valley of the Kings.</p>
+        <a href="#form-section" class="btn-gold w-full inline-block">Book Now</a>
+      </div>
+      <div class="bg-white p-6 rounded-xl pharaonic-card text-center">
+        <h3 class="font-bold text-2xl mb-2">6 Nights / 7 Days</h3>
+        <p class="text-gray-600 mb-4">A longer journey for deep exploration and relaxation along the Nile.</p>
+        <a href="#form-section" class="btn-gold w-full inline-block">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="divider"><i class="fa-solid fa-ankh divider-icon"></i></div>
+
+  <!-- Fleet Section -->
+  <section class="py-16 bg-gray-900 text-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-display font-extrabold text-center mb-12">Our Fleet</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Steigenberger Regency -->
+        <div class="bg-gray-800 rounded-lg pharaonic-card overflow-hidden">
+          <img src="Images/Steigenberger%20Regency%20(1).jpg" class="h-48 w-full object-cover" alt="Steigenberger Regency">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">Steigenberger Regency</h3>
+            <p class="text-gray-300 text-sm mb-4">5★ | 50 Cabins + 2 Suites | Pool, Spa, Gym</p>
+            <p class="text-xl text-brand-gold font-bold mb-4">From $85 / person / night</p>
+            <a href="#form-section" class="btn-gold w-full block text-center">Book This Cruise</a>
+          </div>
+        </div>
+
+        <!-- LeFayan -->
+        <div class="bg-gray-800 rounded-lg pharaonic-card overflow-hidden">
+          <img src="Images/LeFayan%20(1).jpg" class="h-48 w-full object-cover" alt="LeFayan">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">LeFayan</h3>
+            <p class="text-gray-300 text-sm mb-4">5★ | 57 Cabins + 3 Suites | Heated Pool, Gym, WiFi</p>
+            <p class="text-xl text-brand-gold font-bold mb-4">From $210 / person / night</p>
+            <a href="#form-section" class="btn-gold w-full block text-center">Book This Cruise</a>
+          </div>
+        </div>
+
+        <!-- MS Kleos -->
+        <div class="bg-gray-800 rounded-lg pharaonic-card overflow-hidden">
+          <img src="Images/MS%20Kleos%20Nile%20Cruise%20(1).jpg" class="h-48 w-full object-cover" alt="MS Kleos">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">MS Kleos Nile Cruise</h3>
+            <p class="text-gray-300 text-sm mb-4">5★ | 67 Suites | Full Board, Pool, Lounge Shows</p>
+            <p class="text-xl text-brand-gold font-bold mb-4">From $75 / person / night</p>
+            <a href="#form-section" class="btn-gold w-full block text-center">Book This Cruise</a>
+          </div>
+        </div>
+
+        <!-- Golden Boat -->
+        <div class="bg-gray-800 rounded-lg pharaonic-card overflow-hidden">
+          <img src="Images/Golden%20Boat%20Nile%20Cruise%20(1).jpg" class="h-48 w-full object-cover" alt="Golden Boat">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">Golden Boat Nile Cruise</h3>
+            <p class="text-gray-300 text-sm mb-4">5★ | All-Suite | Disco, Pool, Beauty Salon</p>
+            <p class="text-xl text-brand-gold font-bold mb-4">From $140 / person / night</p>
+            <a href="#form-section" class="btn-gold w-full block text-center">Book This Cruise</a>
+          </div>
+        </div>
+
+        <!-- Hapi -->
+        <div class="bg-gray-800 rounded-lg pharaonic-card overflow-hidden">
+          <img src="Images/Hapi%20Nile%20Cruise%20(1).jpg" class="h-48 w-full object-cover" alt="Hapi">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">Hapi Nile Cruise</h3>
+            <p class="text-gray-300 text-sm mb-4">5★ Deluxe | 65 Cabins | Panoramic Bar, Library</p>
+            <p class="text-xl text-brand-gold font-bold mb-4">From $65 / person / night</p>
+            <a href="#form-section" class="btn-gold w-full block text-center">Book This Cruise</a>
+          </div>
+        </div>
+
+        <!-- Semiramis -->
+        <div class="bg-gray-800 rounded-lg pharaonic-card overflow-hidden">
+          <img src="Images/Semiramis%20Nile%20Cruise%20(1).jpg" class="h-48 w-full object-cover" alt="Semiramis">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">Semiramis Nile Cruise</h3>
+            <p class="text-gray-300 text-sm mb-4">5★ | 66 Cabins + 4 Suites | Pool, Gym, 24/7 Service</p>
+            <p class="text-xl text-brand-gold font-bold mb-4">From $85 / person / night</p>
+            <a href="#form-section" class="btn-gold w-full block text-center">Book This Cruise</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="form-section" class="py-20 container mx-auto px-6">
+    <div class="bg-white rounded-xl shadow-lg p-8 md:p-12">
+      <h2 class="text-3xl font-display font-bold mb-6 text-center">Send Your Details to Book</h2>
+      <form class="space-y-4">
+        <input type="text" placeholder="Full Name" class="w-full border p-3 rounded">
+        <input type="email" placeholder="Email Address" class="w-full border p-3 rounded">
+        <input type="tel" placeholder="Phone Number" class="w-full border p-3 rounded">
+        <input type="date" class="w-full border p-3 rounded">
+        <select class="w-full border p-3 rounded">
+          <option>Select Trip Duration</option>
+          <option>3 Nights</option>
+          <option>4 Nights</option>
+          <option>6 Nights</option>
+        </select>
+        <select class="w-full border p-3 rounded">
+          <option>Select Cruise</option>
+          <option>Steigenberger Regency</option>
+          <option>LeFayan</option>
+          <option>MS Kleos</option>
+          <option>Golden Boat</option>
+          <option>Hapi</option>
+          <option>Semiramis</option>
+        </select>
+        <input type="number" placeholder="Number of Adults" class="w-full border p-3 rounded">
+        <textarea placeholder="Special requests or comments" class="w-full border p-3 rounded"></textarea>
+        <button type="submit" class="btn-gold w-full">Confirm Booking</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Floating CTA -->
+  <div class="fixed bottom-4 right-4 flex flex-col gap-4 z-50">
+    <a href="#form-section" class="btn-gold">Book Now</a>
+    <a href="https://wa.me/201146806010" target="_blank" class="bg-green-500 rounded-full w-14 h-14 flex items-center justify-center shadow-lg">
+      <i class="fab fa-whatsapp text-3xl text-white"></i>
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-8 text-center">
+    <p>Hakuna Matata is a proud brand of Capiton for Tour Services</p>
+    <p class="text-gray-400 mt-2">&copy; 2025 Powered by Capiton for Tour Services</p>
+  </footer>
+
+</body>
+</html>
